@@ -2,7 +2,7 @@
 #include <X11/XF86keysym.h> 
 
 /* appearance */
-static unsigned int borderpx  = 1;        /* border pixel of windows */
+static unsigned int borderpx  = 2;        /* border pixel of windows */
 static const unsigned int tabModKey = 0x40;
 static const unsigned int tabCycleKey = 0x17;
 static unsigned int snap      = 32;       /* snap pixel */
@@ -38,7 +38,7 @@ static char *colors[][3] = {
 //};
 
 /* tagging */
-static const char *tags[] = { "1", "2", "3", "4", "5", "6" };
+static const char *tags[] = { "I", "II", "III", "IV", "V", "VI" };
 
 static const Rule rules[] = {
 	/* xprop(1):
@@ -214,6 +214,7 @@ static const Key keys[] = {
     { MODKEY|ShiftMask, XK_l, spawn, {.v = lockcmd } },
     { MODKEY,                       XK_grave,  togglescratch,  {.v = scratchpadcmd } },
     { MODKEY, XK_c, spawn, SHCMD("copyq menu") },
+    { MODKEY, XK_z, spawn,  SHCMD("~/.local/bin/boomer")},
 };
 
 /* button definitions */
